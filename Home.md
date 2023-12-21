@@ -1,3 +1,7 @@
+Welcome to the OpenAPI Typescript Codegen wiki!
+
+Documentation
+===
 - [Basic usage](docs/basic-usage.md)
 - [OpenAPI object](docs/openapi-object.md)
 - [Client instances](docs/client-instances.md) `--name`
