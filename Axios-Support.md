@@ -1,5 +1,3 @@
-# Axios Support
-
 This tool allows you to generate a client based on the [`Axios`](https://www.npmjs.com/package/axios) client.
 The advantage of the Axios client is that it works in both Node.js and Browser based environments.
 If you want to generate the Axios based client then you can specify `--client axios` in the openapi call:
