@@ -2,18 +2,18 @@ Welcome to the OpenAPI Typescript Codegen wiki!
 
 Documentation
 ===
-- [Basic usage](docs/basic-usage.md)
-- [OpenAPI object](docs/openapi-object.md)
-- [Client instances](docs/client-instances.md) `--name`
-- [Argument vs. Object style](docs/arguments-vs-object-style.md) `--useOptions`
-- [Enums vs. Union types](docs/enum-vs-union-types.md) `--useUnionTypes`
-- [Runtime schemas](docs/runtime-schemas.md) `--exportSchemas`
-- [Enum with custom names and descriptions](docs/custom-enums.md)
-- [Nullable props (OpenAPI v2)](docs/nullable-props.md)
-- [Authorization](docs/authorization.md)
-- [External references](docs/external-references.md)
-- [Canceling requests](docs/canceling-requests.md)
-- [Custom request file](docs/custom-request-file.md)
+- [Basic usage](Basic-usage)
+- [OpenAPI object](OpenAPI-object)
+- [Client instances](Client-instances) `--name`
+- [Argument vs. Object style](Arguments-vs-Object-style) `--useOptions`
+- [Enums vs. Union types](Enum-with-custom-names-and-descriptions) `--useUnionTypes`
+- [Runtime schemas](Runtime-schemas) `--exportSchemas`
+- [Enum with custom names and descriptions](Custom-enums)
+- [Nullable props (OpenAPI v2)](Nullable-props-OpenAPI-v2)
+- [Authorization](Authorization)
+- [External references](External-references)
+- [Canceling requests](Canceling-requests)
+- [Custom request file](Custom-request-file)
 
 Support
 ===
