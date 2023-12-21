@@ -1,4 +1,4 @@
-# Axios support
+# Axios Support
 
 This tool allows you to generate a client based on the [`Axios`](https://www.npmjs.com/package/axios) client.
 The advantage of the Axios client is that it works in both Node.js and Browser based environments.
