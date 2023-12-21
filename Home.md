@@ -17,7 +17,7 @@ Documentation
 
 Support
 ===
-- [Babel support](Babel-Support)
-- [Axios support](Axios-Support)
-- [Angular support](Angular-Support)
-- [Node-Fetch support](Node-Fetch-Support)
+- [Babel Support](Babel-Support)
+- [Axios Support](Axios-Support)
+- [Angular Support](Angular-Support)
+- [Node-Fetch Support](Node‐Fetch-Support)
