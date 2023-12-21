@@ -1,4 +1,4 @@
-Welcome to the OpenAPI Typescript Codegen wiki!
+Welcome to the **OpenAPI Typescript Codegen** wiki! 
 
 Documentation
 ===
