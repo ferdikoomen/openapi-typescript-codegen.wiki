@@ -1,5 +1,3 @@
-# Babel Support
-
 If you use enums inside your models / definitions then those enums are by default inside a namespace with the same name
 as your model. This is called declaration merging. However, the [@babel/plugin-transform-typescript](https://babeljs.io/docs/en/babel-plugin-transform-typescript)
 does not support these namespaces, so if you are using babel in your project please use the `--useUnionTypes` flag
