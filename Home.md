@@ -8,7 +8,7 @@ Documentation
 - [Argument vs. Object style](Arguments-vs.-Object-style) `--useOptions`
 - [Enums vs. Union types](Enums-vs.-Union-types) `--useUnionTypes`
 - [Runtime schemas](Runtime-schemas) `--exportSchemas`
-- [Enum with custom names and descriptions](Custom-enums)
+- [Enum with custom names and descriptions](Enum-with-custom-names-and-descriptions)
 - [Nullable props (OpenAPI v2)](Nullable-props-OpenAPI-v2)
 - [Authorization](Authorization)
 - [External references](External-references)
