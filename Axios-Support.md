@@ -26,7 +26,7 @@ in your `tsconfig.json` file:
 
 ## Using a custom Axios client
 
-Sometime you may want to use your own Axios client created by `axios.create` for advanced configuration (e.g. Usage of the popular [axios-retry](https://github.com/softonic/axios-retry) interceptor) without having to [reimplement](./custom-request-file.md) the entire generated Axios request function.
+Sometime you may want to use your own Axios client created by `axios.create` for advanced configuration (e.g. Usage of the popular [axios-retry](https://github.com/softonic/axios-retry) interceptor) without having to [reimplement](Custom-request-file) the entire generated Axios request function.
 
 In those cases, simply construct your own HttpRequest wrapper implementation and pass it into your API client
 
