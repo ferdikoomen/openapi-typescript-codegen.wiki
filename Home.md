@@ -3,6 +3,7 @@ Welcome to the **OpenAPI Typescript Codegen** wiki!
 Documentation
 ===
 - [Basic usage](Basic-usage)
+- [Docker usage](Docker-usage)
 - [OpenAPI object](OpenAPI-object)
 - [Client instances](Client-instances) `--name`
 - [Argument vs. Object style](Arguments-vs.-Object-style) `--useOptions`
