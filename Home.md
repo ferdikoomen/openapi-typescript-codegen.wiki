@@ -25,14 +25,10 @@ Support
 Sponsors
 ===
 
-I'm building and maintaining this library in my spare time, between project work and building a house :smiley:. So, if you or your company use the OpenAPI Typescript Codegen, please consider supporting me. By sponsoring I can free up time to give this project some :heart:. Details can be found here: https://github.com/sponsors/ferdikoomen
+I'm building and maintaining this library in my spare time, between project work and building a house. So, if you or your company use the OpenAPI Typescript Codegen, please consider supporting me. By sponsoring I can free up time to give this project some love! Details can be found here: https://github.com/sponsors/ferdikoomen
 
-One of the first sponsors is **[Speakeasy](https://speakeasyapi.dev/?utm_source=ferdi+repo&utm_medium=github+sponsorship)**: If you are an enterprise looking for a fully managed SDK generation, then this might be a nice match:
+One of the first sponsors is **[Speakeasy](https://speakeasyapi.dev/?utm_source=ferdi+repo&utm_medium=github+sponsorship)**: If you are an enterprise looking for a fully managed SDK generation, then check them out!
 
 <a href="https://speakeasyapi.dev/?utm_source=ferdi+repo&utm_medium=github+sponsorship">
-    <picture>
-        <img alt="speakeasy" src="https://storage.googleapis.com/speakeasy-design-assets/ferdi-sponsorship.png" width="640">
-    </picture>
+    <img alt="speakeasy" src="https://storage.googleapis.com/speakeasy-design-assets/ferdi-sponsorship.png" width="640"/>
 </a>
-
-Thank you for your support! 🙌
