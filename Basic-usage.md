@@ -1,3 +1,15 @@
+## Requirements
+
+The `openapi` CLI needs Node.js 22.12 or newer (since version 0.32.0).
+
+## Install
+
+```
+npm install openapi-typescript-codegen --save-dev
+```
+
+## Usage
+
 ```
 $ openapi --help
 
@@ -16,8 +28,8 @@ $ openapi --help
     --exportModels <value>    Write models to disk (default: true)
     --exportSchemas <value>   Write schemas to disk (default: false)
     --indent <value>          Indentation options [4, 2, tab] (default: "4")
-    --postfixServices         Service name postfix (default: "Service")
-    --postfixModels           Model name postfix
+    --postfixServices <value> Service name postfix (default: "Service")
+    --postfixModels <value>   Model name postfix
     --request <value>         Path to custom request file
     -h, --help                display help for command
 

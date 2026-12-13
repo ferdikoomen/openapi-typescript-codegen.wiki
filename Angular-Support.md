@@ -7,8 +7,8 @@ If you want to generate the Angular based client then you can specify `--client 
 The Angular client has been tested with the following versions:
 
 ```
-"@angular/common": "17.0.x",
-"@angular/core": "17.0.x",
+"@angular/common": "22.3.x",
+"@angular/core": "22.3.x",
 "rxjs": "7.8.x",
 ```
 
